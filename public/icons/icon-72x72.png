@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2563eb;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1d4ed8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="512" height="512" rx="80" fill="url(#grad1)"/>
+  
+  <!-- Calendar Icon -->
+  <rect x="128" y="150" width="256" height="212" rx="20" fill="white" opacity="0.95"/>
+  
+  <!-- Calendar Header -->
+  <rect x="128" y="150" width="256" height="50" rx="20" fill="white"/>
+  <rect x="128" y="180" width="256" height="182" fill="#f8fafc"/>
+  
+  <!-- Calendar Rings -->
+  <rect x="180" y="120" width="12" height="60" rx="6" fill="white" opacity="0.8"/>
+  <rect x="320" y="120" width="12" height="60" rx="6" fill="white" opacity="0.8"/>
+  
+  <!-- Calendar Grid -->
+  <line x1="160" y1="230" x2="350" y2="230" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="160" y1="260" x2="350" y2="260" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="160" y1="290" x2="350" y2="290" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="160" y1="320" x2="350" y2="320" stroke="#e2e8f0" stroke-width="1"/>
+  
+  <!-- Calendar Dates -->
+  <circle cx="175" cy="245" r="8" fill="#dc2626"/>
+  <circle cx="205" cy="245" r="4" fill="#6b7280"/>
+  <circle cx="235" cy="245" r="4" fill="#6b7280"/>
+  <circle cx="175" cy="275" r="8" fill="#dc2626"/>
+  <circle cx="235" cy="275" r="4" fill="#6b7280"/>
+  <circle cx="175" cy="305" r="4" fill="#6b7280"/>
+  <circle cx="205" cy="305" r="8" fill="#dc2626"/>
+  
+  <!-- Clock/Timer Element -->
+  <circle cx="350" cy="280" r="35" fill="white" stroke="#2563eb" stroke-width="3"/>
+  <line x1="350" y1="280" x2="350" y2="260" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+  <line x1="350" y1="280" x2="365" y2="280" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="350" cy="280" r="3" fill="#2563eb"/>
+</svg>

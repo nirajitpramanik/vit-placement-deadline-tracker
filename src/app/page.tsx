@@ -150,7 +150,7 @@ export default function Home() {
         {/* Footer */}
         <footer className="text-center mt-16 py-8 text-gray-500 text-sm">
           <p>Updates automatically every 10 minutes</p>
-          <p className="mt-1">MMade with ❤️ by <a href='https://nirajitpramanik.github.io/'>Nirajit Pramanik</a></p>
+          <p className="mt-1">Made with ❤️ by <a href='https://nirajitpramanik.github.io/' target='_blank'>Nirajit Pramanik</a></p>
         </footer>
       </div>
     </main>
